@@ -227,24 +227,23 @@ Při spuštění se automaticky načtou data z minula (pokud existují).
 
 **Hlavní menu**
 
-[SEM VLOŽ SCREENSHOT 1 – menu]
+<img width="427" height="130" alt="Screenshot 2026-12-23 at 16 45 02" src="https://github.com/user-attachments/assets/2ff4100f-845d-46e4-8df4-a5012def7c0e" />
 
 **Přidání výdaje s překročením limitu**
 
-[SEM VLOŽ SCREENSHOT 2 – varování o limitu]
+<img width="1352" height="849" alt="Screenshot 2026-12-23 at 16 38 30" src="https://github.com/user-attachments/assets/5228faac-4f39-4dde-963f-733d37423281" />
 
 **Přehled měsíce**
 
-[SEM VLOŽ SCREENSHOT 3 – přehled měsíce]
+<img width="598" height="311" alt="Screenshot 2026-12-23 at 16 39 11" src="https://github.com/user-attachments/assets/714bd78d-6c47-404f-804e-594b56ca85b4" />
 
 **Roční statistiky**
 
-[SEM VLOŽ SCREENSHOT 4 – statistiky]
+<img width="598" height="311" alt="Screenshot 2026-12-23 at 16 39 11" src="https://github.com/user-attachments/assets/2510e5c8-c435-4a20-ba2c-7dc353c15aa0" />
 
 **Ošetření chybného vstupu**
 
-[SEM VLOŽ SCREENSHOT 5 – chybný vstup]
-
+<img width="1161" height="412" alt="Screenshot 2026-12-23 at 16 40 58" src="https://github.com/user-attachments/assets/eb0ce68d-9a50-461b-a957-64f23f627801" />
 ---
 
 ## 4. Testování

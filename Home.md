@@ -1,9 +1,10 @@
 # Správce domácího rozpočtu
 
-Semestrální projekt – Informace a systémy
-Autor: Johanka Dařbujanová
-Jazyk: C# (.NET), konzolová aplikace
+**Semestrální projekt:** Informace a systémy
 
+**Autor:** Johanka Dařbujanová
+
+**Jazyk:** C# (.NET), konzolová aplikace
 ---
 
 ## 1. Popis problému a zadání
@@ -239,11 +240,13 @@ Při spuštění se automaticky načtou data z minula (pokud existují).
 
 **Roční statistiky**
 
-<img width="598" height="311" alt="Screenshot 2026-12-23 at 16 39 11" src="https://github.com/user-attachments/assets/2510e5c8-c435-4a20-ba2c-7dc353c15aa0" />
+<img width="566" height="288" alt="Screenshot 2026-12-23 at 16 39 49" src="https://github.com/user-attachments/assets/41a9336c-5ceb-484b-85d4-f37aa9ff35ab" />
+
 
 **Ošetření chybného vstupu**
 
 <img width="1161" height="412" alt="Screenshot 2026-12-23 at 16 40 58" src="https://github.com/user-attachments/assets/eb0ce68d-9a50-461b-a957-64f23f627801" />
+
 ---
 
 ## 4. Testování
